@@ -47,6 +47,14 @@ Before this, I spent 4 years as a Senior Software Engineer shipping developer pl
 - Supports Express, Fastify, Prisma, Redis, BullMQ, Mongoose, Knex
 - Kubernetes-ready health check endpoints
 
+### scroller — Hands-Free Auto-Scroll for Chrome & Firefox
+<a href="https://shayanhussainsb.github.io/scroller/"><img src="https://img.shields.io/badge/Site-shayanhussainsb.github.io/scroller-000000?style=flat-square"></a>
+<a href="https://github.com/ShayanHussainSB/scroller"><img src="https://img.shields.io/badge/GitHub-ShayanHussainSB/scroller-181717?logo=github&style=flat-square"></a>
+
+- One key to start, any speed from 1 to 5000 px/s, remembered per site
+- Words-per-minute mode for novels, measured from each page's own font and column
+- Auto next chapter, night mode, sleep timer; Manifest V3, one codebase for both browsers
+
 ---
 
 ## Tech Stack
