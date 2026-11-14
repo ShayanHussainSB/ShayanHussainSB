@@ -1,130 +1,102 @@
-<h1 align="center">Shayan Hussain</h1>
-<h3 align="center">I build the tools that other developers depend on.</h3>
+[![Shayan M Hussain — On-chain state. In-flight requests. Animated traffic passes the limiter while excess requests receive 429.](./request-path.gif)](https://shayan.jointops.dev)
 
-<p align="center">
-  <a href="mailto:shayanhussain48@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-shayanhussain48@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/shayanhussainsb/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shayanhussainsb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
+# On-chain state. In-flight requests.
 
----
+I’m **Shayan M Hussain**, a backend architect building infrastructure and developer tools for Node.js, Bun, and Solana.
 
-## The Mission
+📍 **Karachi** · 🌍 **Remote, worldwide** · 📦 **[JointOps](https://github.com/JointOps)**
 
-I believe the best software is invisible — it just works, and other people build great things on top of it. That's what I do. I build backend infrastructure, developer tooling, and open source packages that solve real problems for real engineers.
-
-Right now I'm building **JointOps** a collection of open source tools for the Node.js and Bun ecosystem. A rate limiter that handles 3M+ requests per second. A Bun framework that lets Express teams migrate with zero rewrites. A graceful shutdown library that replaces 50+ lines of boilerplate with a single import. And a trust protocol for Solana that tackles the 98.6% scam rate on token launches.
-
-Before this, I spent 4 years as a Senior Software Engineer shipping developer platforms, SDKs in 4 languages, and Solana programs to mainnet. 10+ production services. Zero security incidents. 3x hackathon winner.
-
-7+ years in. Still shipping.
+**[🌐 Enter the portfolio ↗](https://shayan.jointops.dev)** · [✉️ Email](mailto:shayanhussain48@gmail.com) · [🔗 LinkedIn](https://www.linkedin.com/in/shayanhussainsb)
 
 ---
 
-## Projects & Contributions
+## ⚡ A request walks into a server.
 
-### hitlimit — High-Performance Rate Limiter
-<a href="https://hitlimit.jointops.dev"><img src="https://img.shields.io/badge/Docs-hitlimit.jointops.dev-6366f1?style=flat-square"></a>
-<a href="https://github.com/jointops/hitlimit-monorepo"><img src="https://img.shields.io/badge/GitHub-jointops/hitlimit-181717?logo=github&style=flat-square"></a>
+Too many arrive. Something needs limiting. A deployment starts while work is still in flight.
 
-- **3M+ ops/sec**, sub-millisecond latency, 2x faster than express-rate-limit
-- Supports Express, Fastify, Hono, NestJS, Bun.serve, Elysia
-- Zero dependencies, ~7KB core, pluggable stores (Memory, SQLite, Redis)
+That’s where I tend to build.
 
-### bunWay — Express-Compatible Bun Framework
-<a href="https://bunway.jointops.dev"><img src="https://img.shields.io/badge/Docs-bunway.jointops.dev-8b5cf6?style=flat-square"></a>
-<a href="https://github.com/jointops/bunway"><img src="https://img.shields.io/badge/GitHub-jointops/bunway-181717?logo=github&style=flat-square"></a>
+| Along the route | What I built | Take it apart |
+| :--- | :--- | :--- |
+| **01 · Who gets in?** | **🛡️ hitlimit** — rate limiting for Node.js and Bun. Six frameworks, eight storage backends, zero core dependencies. | [Source](https://github.com/JointOps/hitlimit-monorepo) · [Flood the limiter](https://shayan.jointops.dev/#all-hitlimit) |
+| **02 · Where does it go?** | **⚡ bunWay** — the Express API on Bun. Familiar `(req, res, next)`, with 26 middleware built in. | [Source](https://github.com/JointOps/bunway) · [Peel off the middleware](https://shayan.jointops.dev/#all-bunway) |
+| **03 · What survives a deploy?** | **🔌 kaput** — graceful shutdown. Stop admitting traffic, finish in-flight requests, close resources in order. One import. | [Source](https://github.com/JointOps/kaput) · [Send SIGTERM](https://shayan.jointops.dev/#all-kaput) |
 
-- Drop-in Express replacement on Bun's native APIs, zero Node.js polyfills
-- 15+ built-in middleware modules, Express migration guide included
-- v1.0 released, published to npm
+The demos run the actual packages in your browser. Go ahead. Be unreasonable.
 
-### kaput — Zero-Config Graceful Shutdown
-<a href="https://kaput.jointops.dev"><img src="https://img.shields.io/badge/Docs-kaput.jointops.dev-10b981?style=flat-square"></a>
-<a href="https://github.com/jointops/kaput"><img src="https://img.shields.io/badge/GitHub-jointops/kaput-181717?logo=github&style=flat-square"></a>
+## ⛓️ Before the request, there was a chain.
 
-- Single import auto-detects servers, databases, and caches
-- Supports Express, Fastify, Prisma, Redis, BullMQ, Mongoose, Knex
-- Kubernetes-ready health check endpoints
+My Solana work started with NFT communities and grew into the infrastructure behind games: smart contracts, compressed state, indexers, and APIs.
 
-### scroller — Hands-Free Auto-Scroll for Chrome & Firefox
-<a href="https://shayanhussainsb.github.io/scroller/"><img src="https://img.shields.io/badge/Site-shayanhussainsb.github.io/scroller-000000?style=flat-square"></a>
-<a href="https://github.com/ShayanHussainSB/scroller"><img src="https://img.shields.io/badge/GitHub-ShayanHussainSB/scroller-181717?logo=github&style=flat-square"></a>
+At **Honeycomb Protocol**, I worked on game infrastructure and compressed on-chain state, and built the generator that turns **one GraphQL schema into SDKs for JavaScript, Unity, Unreal Engine, and Godot**.
 
-- One key to start, any speed from 1 to 5000 px/s, remembered per site
-- Words-per-minute mode for novels, measured from each page's own font and column
-- Auto next chapter, night mode, sleep timer; Manifest V3, one codebase for both browsers
+At **GameShift**, I worked on NestJS aggregation services, indexers, WebSockets, and in-game payment APIs.
 
----
+<details>
+<summary><b>🧱 Follow the earlier blocks</b></summary>
 
-## Tech Stack
+Work for **Sol Patrol, The Fracture, BONK, and Mad Lads** spanned Anchor/Rust smart contracts, with GraphQL, Node.js, and React around them. Later work reached into Rust, gRPC, and digital asset tooling.
 
+Along the way: **Sandstorm 2023 winner**, **Grizzlython third place**, and **Civic Hackathon winner**.
+
+[Follow the journey on the portfolio →](https://shayan.jointops.dev)
+
+</details>
+
+## 🧪 Beyond the server
+
+**[📜 Scroller](https://github.com/ShayanHussainSB/scroller)** lets you read with your hands free. Adjustable speed, per-site memory, Chrome and Firefox. Sometimes the bottleneck is your thumb.
+
+**🚧 In development · private repositories**
+
+- **🎟️ Usher** — cinema management and ticketing. Designed to prevent two counters from selling the same seat.
+- **⛏️ Quarry** — lead intelligence with evidence behind every score.
+
+The portfolio includes interactive models of their rules.
+
+[See every project, including the interactive models →](https://shayan.jointops.dev/#all)
+
+## 🛠️ Tools of the trade
+
+**🔧 TypeScript · Node.js · Bun · NestJS · GraphQL · WebSockets**<br>
+**🦀 Rust · Anchor · Solana · gRPC**<br>
+**🗄️ PostgreSQL · Redis**
+
+<details>
+<summary><b>🗝️ There is a less conventional way to read my portfolio.</b></summary>
+
+Open [shayan.jointops.dev](https://shayan.jointops.dev), press the backtick key, and enter this in the site’s terminal:
+
+```sh
+ssh guest@shayan
 ```
-Languages           TypeScript · JavaScript · Rust · SQL · Bash
-Frameworks          Node.js · NestJS · Express · Fastify · GraphQL · gRPC · WebSockets
-Databases           PostgreSQL · Redis · MongoDB · Prisma · TypeORM · SeaORM
-Blockchain          Solana · Anchor · Rust Programs · PDAs · CPIs · State Compression
-Cloud & DevOps      AWS (EC2, S3, Lambda, RDS) · Docker · GitHub Actions · CI/CD · Nginx
-Observability       Prometheus · Grafana · OpenTelemetry · Distributed Tracing
+
+Answer `yes`. Then:
+
+```sh
+ls -a
+cat about.txt
 ```
 
----
+You are now browsing the portfolio as a filesystem. `help` lists the commands. The hidden file has an agenda.
 
-## Previous Work
+The browser console and response headers have things to say, too.
 
-### Honeycomb Protocol — Developer Platform for Gaming Infrastructure
-<a href="https://docs.honeycombprotocol.com"><img src="https://img.shields.io/badge/Docs-honeycombprotocol.com-6366f1?style=flat-square"></a>
-
-- Core engineer on platform serving real-time backend for production games
-- Built GraphQL-to-code generator producing type-safe SDKs in 4 languages from a single schema
-- **1000x data compression** for on-chain state while maintaining verification integrity
-
-### GameShift — Developer Platform
-<a href="https://docs.gameshift.dev"><img src="https://img.shields.io/badge/Docs-gameshift.dev-8b5cf6?style=flat-square"></a>
-
-- NestJS backend aggregating asset management, indexers, and real-time WebSocket services
-- Payment processing APIs for in-game transactions; real-time event distribution
+</details>
 
 ---
 
-## Hackathons
+**Every system I’ve built started as somebody’s request. Send me yours.**
 
-<table>
-  <tr>
-    <td align="center"><b>Sandstorm 2023</b><br><sub>Solana Foundation</sub><br><img src="https://img.shields.io/badge/-Winner-gold?style=flat-square"></td>
-    <td align="center"><b>Grizzlython</b><br><sub>Solana</sub><br><img src="https://img.shields.io/badge/-3rd%20Place-CD7F32?style=flat-square"></td>
-    <td align="center"><b>Civic Hackathon</b><br><sub>Web3 Identity</sub><br><img src="https://img.shields.io/badge/-Winner-gold?style=flat-square"></td>
-  </tr>
-</table>
+[✉️ Write to me →](mailto:shayanhussain48@gmail.com) · [🌐 Explore the portfolio →](https://shayan.jointops.dev)
 
----
+<details>
+<summary><b>🔌 Send SIGTERM</b></summary>
 
-## Published Packages
+Six requests in flight. One shutdown signal. Watch the work finish.
 
-<p align="center">
-  <a href="https://www.npmjs.com/package/@joint-ops/hitlimit"><img alt="hitlimit" src="https://img.shields.io/npm/v/@joint-ops/hitlimit?style=flat-square&logo=npm&label=hitlimit"></a>
-  &nbsp;
-  <a href="https://www.npmjs.com/package/bunway"><img alt="bunway" src="https://img.shields.io/npm/v/bunway?style=flat-square&logo=npm&label=bunway"></a>
-  &nbsp;
-  <a href="https://www.npmjs.com/package/@joint-ops/kaput"><img alt="kaput" src="https://img.shields.io/npm/v/@joint-ops/kaput?style=flat-square&logo=npm&label=kaput"></a>
-  &nbsp;
-  <a href="https://www.npmjs.com/org/honeycomb-protocol"><img alt="honeycomb" src="https://img.shields.io/badge/org-@honeycomb--protocol-CB3837?style=flat-square&logo=npm"></a>
-  &nbsp;
-  <a href="https://crates.io/users/ShayanHussainSB"><img alt="crates.io" src="https://img.shields.io/badge/crates.io-ShayanHussainSB-F74C00?style=flat-square&logo=rust"></a>
-  &nbsp;
-  <a href="https://www.nuget.org/packages/HplEdgeClient"><img alt="NuGet" src="https://img.shields.io/nuget/v/HplEdgeClient?style=flat-square&logo=nuget&label=HplEdgeClient"></a>
-</p>
+![Illustrated graceful shutdown: admission closes, six requests finish, HTTP, workers, cache and database close in order, then exit 0.](./shutdown.gif)
 
----
+[Try the working kaput demo →](https://shayan.jointops.dev/#all-kaput)
 
-<p align="center">
-  <a href="mailto:shayanhussain48@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/shayanhussainsb/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-</p>
-
-<p align="center">
-  <sub>Open to remote opportunities worldwide</sub>
-</p>
-
----
+</details>
