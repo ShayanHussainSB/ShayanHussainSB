@@ -51,9 +51,9 @@ Along the way: **Sandstorm 2023 winner**, **Grizzlython third place**, and **Civ
 
 **[🚀 Mission Vigil](https://mission-vigil.vercel.app)**: wake a sleeping Mars base and keep it alive in your browser, with real NASA data. Built with team JointOps for the NASA Space Apps Challenge 2026. Chapter 1 of 6 is playable; the rest is building. [Source](https://github.com/JointOps/mission-vigil)
 
-**🟢 Live early · private repositories**
+**🟢 Coming soon and early access · private repositories**
 
-- **[🎟️ Usher](https://usher-five.vercel.app)**: cinema management and ticketing, designed to prevent two counters from selling the same seat. Phase 1 is live; sales, gates and food are building.
+- **🎟️ Usher**: cinema management and ticketing, designed to prevent two counters from selling the same seat. Coming soon.
 - **[⛏️ Quarry](https://quarrystudio.us)**: lead intelligence with evidence behind every score. Invite-only alpha.
 
 The portfolio includes interactive models of their rules.
