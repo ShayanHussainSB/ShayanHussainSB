@@ -51,17 +51,17 @@ Along the way: **Sandstorm 2023 winner**, **Grizzlython third place**, and **Civ
 
 **[🚀 Mission Vigil](https://mission-vigil.vercel.app)**: wake a sleeping Mars base and keep it alive in your browser, with real NASA data. Built with team JointOps for the NASA Space Apps Challenge 2026. Chapter 1 of 6 is playable; the rest is building. [Source](https://github.com/JointOps/mission-vigil)
 
-**🟢 Coming soon and early access · private repositories**
+**🟢 Early access · private repository**
 
-- **🎟️ Usher**: cinema management and ticketing, designed to prevent two counters from selling the same seat. Coming soon.
 - **[⛏️ Quarry](https://quarrystudio.us)**: lead intelligence with evidence behind every score. Invite-only alpha.
 
-The portfolio includes interactive models of their rules.
+**🚧 Coming soon · private repositories**
 
-**🚧 Building · private repositories**
-
+- **🎟️ Usher**: cinema management and ticketing, designed to prevent two counters from selling the same seat.
 - **🤝 Sathi**: connects people in Karachi with verified nearby workers for errands and skilled services.
 - **♟️ Kinged**: a multi-variant checkers and draughts platform, with one Rust rules engine running natively and in WebAssembly.
+
+The portfolio includes interactive models of Quarry’s and Usher’s rules.
 
 [See every project, including the interactive models →](https://shayan.jointops.dev/#all)
 
