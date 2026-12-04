@@ -62,7 +62,6 @@ The portfolio includes interactive models of their rules.
 
 - **🤝 Sathi**: connects people in Karachi with verified nearby workers for errands and skilled services.
 - **♟️ Kinged**: a multi-variant checkers and draughts platform, with one Rust rules engine running natively and in WebAssembly.
-- **🏠 homesight**: a home network manager that lists every device on your network. Rust agent, Svelte dashboard.
 
 [See every project, including the interactive models →](https://shayan.jointops.dev/#all)
 
