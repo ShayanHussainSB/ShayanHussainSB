@@ -18,9 +18,9 @@ That’s where I tend to build.
 
 | Along the route | What I built | Take it apart |
 | :--- | :--- | :--- |
-| **01 · Who gets in?** | **🛡️ hitlimit** — rate limiting for Node.js and Bun. Six frameworks, eight storage backends, zero core dependencies. | [Source](https://github.com/JointOps/hitlimit-monorepo) · [Flood the limiter](https://shayan.jointops.dev/#all-hitlimit) |
-| **02 · Where does it go?** | **⚡ bunWay** — the Express API on Bun. Familiar `(req, res, next)`, with 26 middleware built in. | [Source](https://github.com/JointOps/bunway) · [Peel off the middleware](https://shayan.jointops.dev/#all-bunway) |
-| **03 · What survives a deploy?** | **🔌 kaput** — graceful shutdown. Stop admitting traffic, finish in-flight requests, close resources in order. One import. | [Source](https://github.com/JointOps/kaput) · [Send SIGTERM](https://shayan.jointops.dev/#all-kaput) |
+| **01 · Who gets in?** | **🛡️ hitlimit** — rate limiting for Node.js and Bun. Six frameworks, eight storage backends, zero core dependencies. | [Website](https://hitlimit.jointops.dev) · [Source](https://github.com/JointOps/hitlimit-monorepo) · [Flood the limiter](https://shayan.jointops.dev/#all-hitlimit) |
+| **02 · Where does it go?** | **⚡ bunWay** — the Express API on Bun. Familiar `(req, res, next)`, with 26 middleware built in. | [Website](https://bunway.jointops.dev) · [Source](https://github.com/JointOps/bunway) · [Peel off the middleware](https://shayan.jointops.dev/#all-bunway) |
+| **03 · What survives a deploy?** | **🔌 kaput** — graceful shutdown. Stop admitting traffic, finish in-flight requests, close resources in order. One import. | [Website](https://kaput-website.vercel.app) · [Source](https://github.com/JointOps/kaput) · [Send SIGTERM](https://shayan.jointops.dev/#all-kaput) |
 
 The demos run the actual packages in your browser. Go ahead. Be unreasonable.
 
@@ -45,14 +45,24 @@ Along the way: **Sandstorm 2023 winner**, **Grizzlython third place**, and **Civ
 
 ## 🧪 Beyond the server
 
-**[📜 Scroller](https://github.com/ShayanHussainSB/scroller)** lets you read with your hands free. Adjustable speed, per-site memory, Chrome and Firefox. Sometimes the bottleneck is your thumb.
+**[📜 Scroller](https://shayanhussainsb.github.io/scroller/)** lets you read with your hands free. Adjustable speed, per-site memory, Chrome and Firefox. Sometimes the bottleneck is your thumb. [Source](https://github.com/ShayanHussainSB/scroller)
 
-**🚧 In development · private repositories**
+**[🎯 jhunt](https://shayanhussainsb.github.io/jhunt/)** is a free, open-source job search dashboard that runs on your own computer. It finds jobs, scores your fit honestly, tailors ATS resumes and tracks every application. No auto-apply. [Source](https://github.com/ShayanHussainSB/jhunt)
 
-- **🎟️ Usher** — cinema management and ticketing. Designed to prevent two counters from selling the same seat.
-- **⛏️ Quarry** — lead intelligence with evidence behind every score.
+**[🚀 Mission Vigil](https://mission-vigil.vercel.app)**: wake a sleeping Mars base and keep it alive in your browser, with real NASA data. Built with team JointOps for the NASA Space Apps Challenge 2026. Chapter 1 of 6 is playable; the rest is building. [Source](https://github.com/JointOps/mission-vigil)
+
+**🟢 Live early · private repositories**
+
+- **[🎟️ Usher](https://usher-five.vercel.app)**: cinema management and ticketing, designed to prevent two counters from selling the same seat. Phase 1 is live; sales, gates and food are building.
+- **[⛏️ Quarry](https://quarrystudio.us)**: lead intelligence with evidence behind every score. Invite-only alpha.
 
 The portfolio includes interactive models of their rules.
+
+**🚧 Building · private repositories**
+
+- **🤝 Sathi**: connects people in Karachi with verified nearby workers for errands and skilled services.
+- **♟️ Kinged**: a multi-variant checkers and draughts platform, with one Rust rules engine running natively and in WebAssembly.
+- **🏠 homesight**: a home network manager that lists every device on your network. Rust agent, Svelte dashboard.
 
 [See every project, including the interactive models →](https://shayan.jointops.dev/#all)
 
